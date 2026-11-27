@@ -1,0 +1,22 @@
+# Proprietary Firmware License Agreement
+
+**Copyright (c) 2026 Richy. All Rights Reserved.**
+
+## 1. Ownership & Confidentiality
+This firmware, including all compiled binaries, object code, configuration files, and associated release artifacts ("Software"), is the confidential and proprietary property of the Author. No ownership rights or intellectual property licenses are transferred under this Agreement.
+
+## 2. Limited Grant of Use
+Subject to strict compliance with these terms, you are granted a limited, non-exclusive, non-transferable, revocable license to install and execute the Software solely on authorized hardware explicitly intended by the Author for personal, non-commercial use.
+
+## 3. Restrictions
+Unless expressly authorized in writing by the Author, you shall **not**:
+* **Decompile or Reverse Engineer:** Disassemble, decompile, decode, decrypt, extract, or otherwise attempt to derive the source code, underlying algorithms, cryptographic keys, or internal structure of the Software.
+* **Modify or Create Derivative Works:** Alter, patch, adapt, or create derivative works based on the Software.
+* **Redistribute or Share:** Copy, publish, host, distribute, sublicense, sell, rent, or make the Software or its release binaries available to any third party.
+* **Unauthorized Use:** Use the Software on unauthorized hardware, bypass security or pairing mechanisms, or operate the Software outside the scope of the Author's intended purpose.
+
+## 4. Termination
+This license automatically terminates without notice if you breach any provision of this Agreement. Upon termination, you must immediately cease all use of the Software and permanently delete all copies in your possession.
+
+## 5. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY—WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE—ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
